@@ -117,7 +117,7 @@ dparse==0.6.4
     #   safety-schemas
 executing==2.2.1
     # via stack-data
-faker==40.36.0
+faker==40.63.0
     # via dfp-poc (dfp-poc/pyproject.toml)
 fastapi==0.162.5
     # via mlflow-skinny
