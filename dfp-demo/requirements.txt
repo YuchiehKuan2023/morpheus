@@ -195,7 +195,7 @@ h2==4.4.1
     # via httpx
 hdbscan==0.8.44
     # via dfp-demo (dfp-demo/pyproject.toml)
-hf-xet==1.6.0
+hf-xet==1.8.0
     # via huggingface-hub
 holidays==0.106
     # via prophet
