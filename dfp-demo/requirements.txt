@@ -583,7 +583,7 @@ psutil==7.2.2
     # via
     #   dfp-demo (dfp-demo/pyproject.toml)
     #   ipykernel
-psycopg2-binary==2.9.12
+psycopg2-binary==2.9.13
     # via dfp-demo (dfp-demo/pyproject.toml)
 ptyprocess==0.7.0
     # via
