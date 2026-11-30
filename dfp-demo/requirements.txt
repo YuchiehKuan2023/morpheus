@@ -678,7 +678,7 @@ pyzmq==27.2.0
     #   jupyter-client
     #   jupyter-console
     #   jupyter-server
-qdrant-client==1.18.0
+qdrant-client==1.20.0
     # via dfp-demo (dfp-demo/pyproject.toml)
 redis==8.1.0
     # via dfp-demo (dfp-demo/pyproject.toml)
