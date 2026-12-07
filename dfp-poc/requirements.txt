@@ -123,7 +123,7 @@ fastapi==0.162.5
     # via mlflow-skinny
 fastjsonschema==2.22.2
     # via nbformat
-filelock==4.0.0
+filelock==4.1.0
     # via
     #   python-discovery
     #   safety
