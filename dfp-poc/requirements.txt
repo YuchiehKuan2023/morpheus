@@ -422,7 +422,7 @@ platformdirs==4.12.4
     #   virtualenv
 plotly==7.1.0
     # via dfp-poc (dfp-poc/pyproject.toml)
-pluggy==1.6.0
+pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
