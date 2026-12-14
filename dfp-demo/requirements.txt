@@ -784,7 +784,7 @@ spacy-legacy==3.0.12
     # via spacy
 spacy-loggers==1.0.5
     # via spacy
-sqlalchemy==2.0.52
+sqlalchemy==2.0.59
     # via
     #   alembic
     #   mlflow
