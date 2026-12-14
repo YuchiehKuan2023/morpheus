@@ -470,7 +470,7 @@ pydantic==2.13.5
     #   mlflow-tracing
     #   safety
     #   safety-schemas
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.21.0
     # via
