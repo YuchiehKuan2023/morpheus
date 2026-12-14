@@ -599,7 +599,7 @@ pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.11
     # via cffi
-pydantic==2.13.4
+pydantic==2.14.4
     # via
     #   confection
     #   dfp-demo (dfp-demo/pyproject.toml)
