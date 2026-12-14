@@ -372,7 +372,7 @@ opentelemetry-proto==1.44.0
     # via
     #   mlflow-skinny
     #   mlflow-tracing
-opentelemetry-sdk==1.44.0
+opentelemetry-sdk==1.46.1
     # via
     #   mlflow-skinny
     #   mlflow-tracing
