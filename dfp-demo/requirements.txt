@@ -38,7 +38,7 @@ attrs==26.1.0
     #   referencing
 authlib==1.9.5
     # via safety
-babel==2.18.0
+babel==2.19.0
     # via jupyterlab-server
 bandit[toml]==1.9.4
     # via dfp-demo (dfp-demo/pyproject.toml)
