@@ -570,7 +570,7 @@ prompt-toolkit==3.0.53
     # via
     #   ipython
     #   jupyter-console
-prophet==1.4.0
+prophet==1.6.0
     # via dfp-demo (dfp-demo/pyproject.toml)
 protobuf==7.35.1
     # via
