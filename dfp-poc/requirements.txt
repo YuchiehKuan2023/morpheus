@@ -306,7 +306,7 @@ mdurl==0.1.2
     # via markdown-it-py
 mistune==3.3.4
     # via nbconvert
-mlflow==3.18.1
+mlflow==3.18.2
     # via dfp-poc (dfp-poc/pyproject.toml)
 mlflow-skinny==3.18.1
     # via mlflow
