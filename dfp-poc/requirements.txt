@@ -420,7 +420,7 @@ platformdirs==4.12.4
     #   jupyter-core
     #   python-discovery
     #   virtualenv
-plotly==7.1.0
+plotly==7.2.0
     # via dfp-poc (dfp-poc/pyproject.toml)
 pluggy==1.7.0
     # via
