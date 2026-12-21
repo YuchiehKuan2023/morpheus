@@ -546,7 +546,7 @@ platformdirs==4.12.4
     #   jupyter-core
     #   python-discovery
     #   virtualenv
-plotly==6.9.0
+plotly==7.2.0
     # via dfp-demo (dfp-demo/pyproject.toml)
 pluggy==1.7.0
     # via
