@@ -580,7 +580,7 @@ scipy==1.15.3
     #   skops
 seaborn==0.13.2
     # via dfp-poc (dfp-poc/pyproject.toml)
-send2trash==2.1.0
+send2trash==2.2.0
     # via jupyter-server
 shellingham==1.5.4
     # via typer
