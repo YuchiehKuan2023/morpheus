@@ -406,7 +406,7 @@ murmurhash==1.0.15
     #   thinc
 mypy==2.4.1
     # via dfp-demo (dfp-demo/pyproject.toml)
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via
     #   black
     #   mypy
