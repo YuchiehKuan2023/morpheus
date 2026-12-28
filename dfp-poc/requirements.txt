@@ -53,7 +53,7 @@ cachetools==7.2.0
     # via
     #   mlflow-skinny
     #   mlflow-tracing
-certifi==2026.7.22
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
