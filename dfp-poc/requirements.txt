@@ -35,7 +35,7 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-authlib==1.9.5
+authlib==1.9.12
     # via safety
 babel==2.19.0
     # via jupyterlab-server
